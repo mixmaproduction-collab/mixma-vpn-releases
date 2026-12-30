@@ -1,6 +1,6 @@
 {
-  "version": "0.2.53",
-  "url": "https://vpn.mixma.ai/#download",
   "notes": "MIXMA VPN v0.2.53",
-  "sha256_windows": "715d73fa63b374231fbed81363eb83d9761e31df79f0dbd7a8769b7dbfa25e3c"
+  "sha256_windows": "fca5f98f73d334e318910a8a55a89a0c9e465670ab38bb105de76935c66e7295",
+  "url": "https://vpn.mixma.ai/#download",
+  "version": "0.2.53"
 }
